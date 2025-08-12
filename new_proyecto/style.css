@@ -1,0 +1,291 @@
+/* Estilos Generales */
+:root {
+    --primary-color: #007bff;
+    --secondary-color: #6c757d;
+    --success-color: #28a745;
+    --danger-color: #dc3545;
+    --warning-color: #ffc107;
+    --info-color: #17a2b8;
+    --light-color: #f8f9fa;
+    --dark-color: #343a40;
+    --text-color: #333;
+    --border-color: #dee2e6;
+    --bg-light: #f4f7f6;
+    --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-family);
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--bg-light);
+}
+
+.container {
+    display: flex;
+    flex-direction: flex;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    overflow: hidden;
+    padding: 0 20px;
+}
+.logo_container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 20px;
+    width: 100px;
+    height: 100px;
+}
+.logo_container img {
+    max-width: 100%;
+    height: auto;
+    object-fit:cover ;
+}
+/* Encabezado */
+header {
+    background: var(--dark-color);
+    color: var(--light-color);
+    padding: 1rem 0;
+    border-bottom: 3px solid var(--primary-color);
+}
+
+header h1 {
+    margin: 0;
+    padding: 0;
+    float: left;
+    font-size: 1.8rem;
+}
+
+header nav {
+    float: right;
+    margin-top: 10px;
+}
+
+header ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+header li {
+    display: inline;
+    padding: 0 15px;
+}
+
+header a {
+    color: var(--light-color);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+header a:hover {
+    color: var(--primary-color);
+}
+
+/* Secciones CRUD */
+main {
+    padding: 2rem 0;
+}
+
+.crud-section {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.crud-section h2 {
+    color: var(--primary-color);
+    margin-top: 0;
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 10px;
+}
+
+/* Botones */
+.btn {
+    display: inline-block;
+    background: var(--primary-color);
+    color: #fff;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    list-style: none;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
+
+.btn.primary { background: var(--primary-color); }
+.btn.primary:hover { background: #0056b3; }
+
+.btn.secondary { background: var(--secondary-color); }
+.btn.secondary:hover { background: #5a6268; }
+
+.btn.edit { background: var(--warning-color); color: var(--dark-color); }
+.btn.edit:hover { background: #e0a800; }
+
+.btn.delete { background: var(--danger-color); }
+.btn.delete:hover { background: #c82333; }
+
+.btn.view { background: var(--info-color); }
+.btn.view:hover { background: #138496; }
+
+/* Tablas */
+.table-responsive {
+    overflow-x: auto; /* Permite desplazamiento horizontal en pantallas pequeñas */
+    margin-top: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+table th,
+table td {
+    padding: 12px 15px;
+    border: 1px solid var(--border-color);
+    text-align: left;
+}
+
+table th {
+    background-color: var(--light-color);
+    font-weight: bold;
+    color: var(--dark-color);
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+table tbody tr:hover {
+    background-color: #e9ecef;
+}
+
+/* Formularios */
+.crud-form {
+    background: #f9f9f9;
+    padding: 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.crud-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.crud-form input[type="text"],
+.crud-form input[type="email"],
+.crud-form select {
+    width: calc(100% - 22px); /* Ajuste para padding y borde */
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.crud-form input[type="text"]:focus,
+.crud-form input[type="email"]:focus,
+.crud-form select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+/* Utilidades */
+.hidden {
+    display: none;
+}
+
+/* Pie de página */
+footer {
+    background: var(--dark-color);
+    color: var(--light-color);
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 30px;
+    border-top: 3px solid var(--primary-color);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header h1 {
+        float: none;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    header nav {
+        float: none;
+        text-align: center;
+    }
+
+    header li {
+        display: block;
+        padding: 5px 0;
+    }
+
+    .btn {
+        display: block;
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+
+    table th,
+    table td {
+        font-size: 0.9rem;
+        padding: 8px 10px;
+    }
+
+    /* Ocultar algunas columnas en pantallas pequeñas si es necesario para tablas muy anchas */
+    /* table thead tr th:nth-child(4),
+    table tbody tr td:nth-child(4) {
+        display: none;
+    } */
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 10px;
+    }
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    .crud-section {
+        padding: 15px;
+    }
+
+    .crud-section h2 {
+        font-size: 1.5rem;
+    }
+
+    .crud-form input[type="text"],
+    .crud-form input[type="email"],
+    .crud-form select {
+        width: calc(100% - 20px); /* Ajuste para padding y borde en móviles */
+    }
+}
